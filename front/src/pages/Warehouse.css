@@ -51,9 +51,16 @@
   }
 
   .audit-table-scroll {
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    overflow-x: hidden;
     max-width: 100%;
+  }
+
+  /* Hide date and reason columns on mobile — show only name, qty, type */
+  .audit-table th:nth-child(3),
+  .audit-table td:nth-child(3),
+  .audit-table th:nth-child(5),
+  .audit-table td:nth-child(5) {
+    display: none;
   }
 
   .audit-table th,
@@ -240,7 +247,7 @@
 }
 
 .audit-table-scroll {
-  overflow-x: auto;
+  overflow-x: hidden;
   border-radius: 12px;
   border: 1px solid var(--border);
 }
